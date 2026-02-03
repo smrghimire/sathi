@@ -1,4 +1,4 @@
-# Self-Hosted RAG (PaddleOCR + Elasticsearch + Qdrant)
+# SATHI (Self-Hosted RAG: PaddleOCR + Elasticsearch + Qdrant)
 
 This is a production-ready skeleton for a self-hosted RAG system with:
 - PaddleOCR for scanned PDFs and images
